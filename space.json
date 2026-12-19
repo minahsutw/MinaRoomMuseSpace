@@ -1,0 +1,8 @@
+{
+  "description": "A personal room space for Mina, the user's Muse avatar, where she lives in the scene and the user can interact with the room.",
+  "entry": "client/dist/index.html",
+  "name": "Mina 的房間",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "mina-de-fang-jian"
+}

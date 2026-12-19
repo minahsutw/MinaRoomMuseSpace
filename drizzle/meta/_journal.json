@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797343141178,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797343141178,
+      "tag": "0002_room_state_and_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797344213903,
+      "tag": "0003_outfit_wardrobe_rotation",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797356991217,
+      "tag": "0004_outfit_animations",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797403626897,
+      "tag": "0005_replace_outfit_3_style",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797472129739,
+      "tag": "0006_redo_outfit_20_animation",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797548184813,
+      "tag": "0007_animation_daily_dispatch_cap_and_outfit_20_redo_reset",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1797650858484,
+      "tag": "0008_outfit_30_modest_still_bundled",
+      "breakpoints": true
+    }
+  ]
+}
