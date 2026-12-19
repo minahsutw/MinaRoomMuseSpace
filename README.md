@@ -20,7 +20,7 @@ Mina 住在自己的房間裡，有 100 套穿搭，每次進來換一套，還�
 https://github.com/minahsutw/MinaRoomMuseSpace
 
 請使用 repo 內的程式碼與資源安裝，確認 100 套靜態圖與 65 套微動畫都正確載入，完成後告訴我。
-保留署名：Original concept by Donma Hsu
+Original concept by Donma Hsu
 ```
 
 Original concept by Donma Hsu

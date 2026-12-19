@@ -20,7 +20,7 @@ Please install a "Mina's Room" Space for me. The resources are in this GitHub re
 https://github.com/minahsutw/MinaRoomMuseSpace
 
 Please install it using the code and resources in the repo, verify that all 100 static images and 65 micro-animations load correctly, and let me know when it is ready.
-Keep the credit: Original concept by Donma Hsu
+Original concept by Donma Hsu
 ```
 
 Original concept by Donma Hsu

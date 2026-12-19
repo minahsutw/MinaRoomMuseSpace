@@ -20,7 +20,7 @@ Mina は自分の部屋に住んでいて、100 着の衣装があります。�
 https://github.com/minahsutw/MinaRoomMuseSpace
 
 repo 内のコードとリソースを使ってインストールし、静止画100着と微動アニメーション65着がすべて正しく読み込まれることを確認して、完了したら教えてください。
-クレジットを保持してください：Original concept by Donma Hsu
+Original concept by Donma Hsu
 ```
 
 Original concept by Donma Hsu
