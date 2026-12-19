@@ -6,6 +6,17 @@ Original concept by Donma Hsu
 
 Muse Space：Mina が自分の部屋に住み、100 着の衣装、微動アニメーション、全画面シーンがあります。入るたびに一度だけ衣装が変わり、その後は固定、プリロード後にクロスフェードします。微動がある衣装は直接再生（1回のみ、ループなし、最後のフレームで停止）。Mina をタップして会話、メッセージ、昼/夕方/夜の切替ができます。
 
+## 実際の動作 Sample
+
+第66着の微動 MP4（実際に動作中のバージョン、720×1280、約6秒、1回再生して最後のフレームで停止）：
+
+[![Mina の部屋 実際の動作 sample — 第66着](assets/sample/mina-room-sample-outfit-066.jpg)](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-sample-outfit-066.mp4)
+
+<video controls width="360" poster="assets/sample/mina-room-sample-outfit-066.jpg" src="https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-sample-outfit-066.mp4"></video>
+
+- ▶ [GitHub で sample MP4 を再生](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-sample-outfit-066.mp4)
+- [直接ダウンロード / raw ファイル](https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-sample-outfit-066.mp4)（`assets/sample/mina-room-sample-outfit-066.mp4`）
+
 ## リソース（2026-12-19）
 
 - 静止画：100 着、`assets/static/outfit-001.webp` … `outfit-100.webp`

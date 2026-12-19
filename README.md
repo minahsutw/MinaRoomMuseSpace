@@ -8,6 +8,17 @@ Original concept by Donma Hsu
 每次進入自動換一套（換一套後固定，預載後交叉淡入），有微動的套裝直接播放動畫版
 （播一次、不循環、停在最後一格），可以點 Mina 對話、留言、切換白天/黃昏/夜晚。
 
+## 實際運行 Sample
+
+第 66 套「鋼灰開源娘」微動 MP4（實際運行中版本，720×1280，約 6 秒，播一次停格）：
+
+[![Mina 房間實際運行 sample — 第 66 套](assets/sample/mina-room-sample-outfit-066.jpg)](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-sample-outfit-066.mp4)
+
+<video controls width="360" poster="assets/sample/mina-room-sample-outfit-066.jpg" src="https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-sample-outfit-066.mp4"></video>
+
+- ▶ [在 GitHub 播放 sample MP4](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-sample-outfit-066.mp4)
+- [直接下載 / 原始檔](https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-sample-outfit-066.mp4)（`assets/sample/mina-room-sample-outfit-066.mp4`）
+
 ## 資源盤點（2026-12-19）
 
 - 靜態圖：100 套齊全，`assets/static/outfit-001.webp` … `outfit-100.webp`

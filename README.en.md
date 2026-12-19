@@ -6,6 +6,17 @@ Original concept by Donma Hsu
 
 A Muse Space: Mina lives in her own room with 100 outfits, micro-animation versions, and a fullscreen scene. Each entry changes outfit once, then stays fixed, with preload and crossfade. Outfits with micro-animation play directly (once, no loop, hold final frame). You can tap Mina to chat, leave messages, and switch day/dusk/night.
 
+## Live Sample
+
+Outfit 066 micro-animation MP4 from the actual running room (720×1280, ~6s, plays once and holds the final frame):
+
+[![Mina's Room live sample — outfit 066](assets/sample/mina-room-sample-outfit-066.jpg)](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-sample-outfit-066.mp4)
+
+<video controls width="360" poster="assets/sample/mina-room-sample-outfit-066.jpg" src="https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-sample-outfit-066.mp4"></video>
+
+- ▶ [Play the sample MP4 on GitHub](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-sample-outfit-066.mp4)
+- [Direct download / raw file](https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-sample-outfit-066.mp4) (`assets/sample/mina-room-sample-outfit-066.mp4`)
+
 ## Resources (2026-12-19)
 
 - Static images: 100 outfits, `assets/static/outfit-001.webp` … `outfit-100.webp`
