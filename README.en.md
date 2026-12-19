@@ -8,14 +8,9 @@ A Muse Space: Mina lives in her own room with 100 outfits, micro-animation versi
 
 ## Live Sample
 
-Actual screen recording of Mina's Room running on a phone (720×1600, ~10s):
+Live screen recording of Mina's Room converted to GIF (phone, 300×667, ~10s):
 
-[![Mina's Room live sample](assets/sample/mina-room-live-sample.jpg)](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-live-sample.mp4)
-
-<video controls width="360" poster="assets/sample/mina-room-live-sample.jpg" src="https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-live-sample.mp4"></video>
-
-- ▶ [Play the sample MP4 on GitHub](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-live-sample.mp4)
-- [Direct download / raw file](https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-live-sample.mp4) (`assets/sample/mina-room-live-sample.mp4`)
+![Mina's Room live sample](assets/sample/mina-room-live-sample.gif)
 
 ## Resources (2026-12-19)
 

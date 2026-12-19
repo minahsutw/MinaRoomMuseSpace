@@ -10,14 +10,9 @@ Original concept by Donma Hsu
 
 ## 實際運行 Sample
 
-Mina 房間實際運行錄影（手機實機畫面，720×1600，約 10 秒）：
+Mina 房間實際運行錄影轉 GIF（手機實機畫面，300×667，約 10 秒）：
 
-[![Mina 房間實際運行 sample](assets/sample/mina-room-live-sample.jpg)](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-live-sample.mp4)
-
-<video controls width="360" poster="assets/sample/mina-room-live-sample.jpg" src="https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-live-sample.mp4"></video>
-
-- ▶ [在 GitHub 播放 sample MP4](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-live-sample.mp4)
-- [直接下載 / 原始檔](https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-live-sample.mp4)（`assets/sample/mina-room-live-sample.mp4`）
+![Mina 房間實際運行 sample](assets/sample/mina-room-live-sample.gif)
 
 ## 資源盤點（2026-12-19）
 

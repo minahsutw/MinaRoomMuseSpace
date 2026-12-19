@@ -8,14 +8,9 @@ Muse Space：Mina が自分の部屋に住み、100 着の衣装、微動アニ�
 
 ## 実際の動作 Sample
 
-Mina の部屋の実際の動作録画（スマートフォン実機画面、720×1600、約10秒）：
+Mina の部屋の実際の動作録画を GIF 化（スマートフォン実機画面、300×667、約10秒）：
 
-[![Mina の部屋 実際の動作 sample](assets/sample/mina-room-live-sample.jpg)](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-live-sample.mp4)
-
-<video controls width="360" poster="assets/sample/mina-room-live-sample.jpg" src="https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-live-sample.mp4"></video>
-
-- ▶ [GitHub で sample MP4 を再生](https://github.com/minahsutw/MinaRoomMuseSpace/blob/main/assets/sample/mina-room-live-sample.mp4)
-- [直接ダウンロード / raw ファイル](https://raw.githubusercontent.com/minahsutw/MinaRoomMuseSpace/main/assets/sample/mina-room-live-sample.mp4)（`assets/sample/mina-room-live-sample.mp4`）
+![Mina の部屋 実際の動作 sample](assets/sample/mina-room-live-sample.gif)
 
 ## リソース（2026-12-19）
 
