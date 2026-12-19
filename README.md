@@ -1,5 +1,7 @@
 # MinaRoomMuseSpace — Mina 的房間
 
+繁體中文 | [English](README.en.md) | [日本語](README.ja.md)
+
 Original concept by Donma Hsu
 
 一個 Muse Space：Mina 住在自己的房間裡，100 套穿搭、微動畫版本、全螢幕場景。
