@@ -3301,7 +3301,12 @@
         "origin": "blobs key outfit-100",
         "sha256": "8bb4972c2f551afabded16ec5c53a3161119420e74c5b6c26f0f484045d476e5"
       },
-      "animation": null
+      "animation": {
+        "file": "assets/animations/outfit-100.mp4",
+        "bytes": 2035184,
+        "origin": "blobs key outfit-anim-100.mp4",
+        "sha256": "83e90c436f779a923b463abe69f77673422def388f00b21639e7351e61b6deac"
+      }
     }
   ]
 }
