@@ -20,6 +20,7 @@ Mina 住在自己的房間裡，有 100 套穿搭，每次進來換一套，還�
 https://github.com/minahsutw/MinaRoomMuseSpace
 
 請使用 repo 內的程式碼與資源安裝，確認 100 套靜態圖與 82 套微動畫都正確載入，完成後告訴我。
+製作 Space 時，請把房間裡所有文字內容（介面、對話、按鈕等）翻譯成我自己的語言，讓我用自己的語言使用，不要保留原文語言。
 Original concept by Donma Hsu
 ```
 
