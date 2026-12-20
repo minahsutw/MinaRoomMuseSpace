@@ -101,7 +101,7 @@
 | 95 | 瑜珈運動裝 | 運動風 | 伸懶腰・頭髮晃動 | 電影感場景 | `assets/static/outfit-095.webp` | `assets/animations/outfit-095.mp4` |
 | 96 | 池畔度假裝 | 夏日風 | 頭髮飄動・回眸微笑 | 天氣資訊畫面 | `assets/static/outfit-096.webp` | `assets/animations/outfit-096.mp4` |
 | 97 | 音樂祭辣妹 | 搖滾風 | 揮手・笑出聲 | 泛用動畫場景 | `assets/static/outfit-097.webp` | `assets/animations/outfit-097.mp4` |
-| 98 | DJ 耳機娘 | 派對風 | 跟著節奏輕晃・微笑 | 音樂表演 | `assets/static/outfit-098.webp` | （尚未生成） |
+| 98 | DJ 耳機娘 | 派對風 | 跟著節奏輕晃・微笑 | 音樂表演 | `assets/static/outfit-098.webp` | `assets/animations/outfit-098.mp4` |
 | 99 | 電競選手娘 | 科技風 | 撥馬尾・點頭 | 遊戲畫面 | `assets/static/outfit-099.webp` | （尚未生成） |
 | 100 | 百套紀念銀白女王 | 紀念款 | 吹飛吻・眨眼 | 自然紀錄片 | `assets/static/outfit-100.webp` | （尚未生成） |
 
