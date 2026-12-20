@@ -265,6 +265,21 @@ export function App() {
       !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
   const [lampGlow, setLampGlow] = useState(true);
+  /** Wide screens show the whole portrait scene (contain + ambient
+   * blurred fill) instead of cropping it with cover; phones keep
+   * the original full-bleed cover. */
+  const [isWide, setIsWide] = useState(
+    () =>
+      typeof window !== "undefined" &&
+      window.matchMedia("(min-width: 768px)").matches,
+  );
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 768px)");
+    const onChange = () => setIsWide(mq.matches);
+    onChange();
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
   /** Time of day from the clock; re-checked so an open room follows it. */
   const [autoTime, setAutoTime] = useState<TimeOfDay>(() => autoTimeOfDay());
   /** Manual override from the single time button; null = following now. */
@@ -696,14 +711,30 @@ export function App() {
         {layers.map((layer) => {
           const layerOutfit = outfitById(layer.outfitId);
           const style = {
+            objectFit: isWide && !closeUp ? "contain" : "cover",
             objectPosition: "50% 30%",
             opacity: layer.visible ? 1 : 0,
             transform: closeUp ? "scale(1.45)" : "scale(1)",
             transformOrigin: "50% 42%",
           } as const;
           const className =
-            "absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-700 ease-out";
-          return layer.kind === "video" ? (
+            "absolute inset-0 h-full w-full transition-[opacity,transform] duration-700 ease-out";
+          const ambientSrc =
+            thumbFor(layer.outfitId) ??
+            (layer.kind === "still" ? layer.src : null);
+          return (
+            <div key={layer.uid} className="absolute inset-0">
+              {isWide && !closeUp && ambientSrc && (
+                <img
+                  aria-hidden
+                  src={ambientSrc}
+                  alt=""
+                  draggable={false}
+                  className="absolute inset-0 h-full w-full scale-110 object-cover blur-2xl brightness-[0.72] saturate-[1.15] transition-opacity duration-700 ease-out"
+                  style={{ opacity: layer.visible ? 1 : 0 }}
+                />
+              )}
+              {layer.kind === "video" ? (
             <video
               key={layer.uid}
               ref={(el) => {
@@ -745,6 +776,8 @@ export function App() {
               style={style}
               draggable={false}
             />
+              )}
+            </div>
           );
         })}
       </div>
@@ -802,7 +835,23 @@ export function App() {
         }`}
       />
 
-      {/* hotspots (hidden in close-up / pure view so the frame stays on Mina) */}
+      {/* Hotspots + bursts live inside the scene frame: on wide
+          screens that frame is the contained portrait rectangle, so
+          labels stay on the room objects they name. */}
+      <div
+        className="pointer-events-none absolute"
+        style={
+          isWide && !closeUp
+            ? {
+                left: "50%",
+                top: "50%",
+                width: "min(100vw, calc(100dvh * 0.5625))",
+                height: "min(100dvh, calc(100vw * 1.7778))",
+                transform: "translate(-50%, -50%)",
+              }
+            : { inset: 0 }
+        }
+      >
       {!closeUp &&
         !uiHidden &&
         hotspots.map((h) => (
@@ -811,7 +860,7 @@ export function App() {
           type="button"
           aria-label={h.label}
           onClick={h.onClick}
-          className="group absolute cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-white"
+          className="group pointer-events-auto absolute cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-white"
           style={{
             left: `${h.box.left}%`,
             top: `${h.box.top}%`,
@@ -848,6 +897,7 @@ export function App() {
           }}
         />
       ))}
+      </div>
 
       {/* top overlay: pure view keeps only a small restore button,
           close-up keeps only the exit button */}
