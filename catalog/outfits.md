@@ -86,7 +86,7 @@
 | 80 | 芭蕾舞裙風 | 舞蹈風 | 小轉圈・裙襬晃動 | 天氣資訊畫面 | `assets/static/outfit-080.webp` | `assets/animations/outfit-080.mp4` |
 | 81 | 花式滑冰裝 | 運動風 | 小轉圈・裙襬晃動 | 泛用動畫場景 | `assets/static/outfit-081.webp` | `assets/animations/outfit-081.mp4` |
 | 82 | 韻律體操裝 | 運動風 | 撥馬尾・點頭 | 音樂表演 | `assets/static/outfit-082.webp` | `assets/animations/outfit-082.mp4` |
-| 83 | 改良武道服 | 東方風 | 頭髮飄動・回眸微笑 | 遊戲畫面 | `assets/static/outfit-083.webp` | （尚未生成） |
+| 83 | 改良武道服 | 東方風 | 頭髮飄動・回眸微笑 | 遊戲畫面 | `assets/static/outfit-083.webp` | `assets/animations/outfit-083.mp4` |
 | 84 | 忍者風 | 和風 | 微微鞠躬・微笑 | 自然紀錄片 | `assets/static/outfit-084.webp` | （尚未生成） |
 | 85 | 改良巫女裝 | 和風 | 微微鞠躬・微笑 | 料理節目 | `assets/static/outfit-085.webp` | （尚未生成） |
 | 86 | 溫泉浴衣短款 | 和風 | 摀嘴打哈欠・眨眼 | 運動比賽 | `assets/static/outfit-086.webp` | （尚未生成） |
