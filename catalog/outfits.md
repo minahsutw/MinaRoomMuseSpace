@@ -94,9 +94,9 @@
 | 88 | 黑貓萬聖裝 | 節慶風 | 貓爪揮手・歪頭 | 天氣資訊畫面 | `assets/static/outfit-088.webp` | （尚未生成） |
 | 89 | 聖誕麋鹿娘 | 節慶風 | 吹飛吻・眨眼 | 泛用動畫場景 | `assets/static/outfit-089.webp` | `assets/animations/outfit-089.mp4` |
 | 90 | 跨年銀色亮片裙 | 派對風 | 跟著節奏輕晃・微笑 | 音樂表演 | `assets/static/outfit-090.webp` | `assets/animations/outfit-090.mp4` |
-| 91 | 情人節巧克力娘 | 節慶風 | 小轉圈・裙襬晃動 | 遊戲畫面 | `assets/static/outfit-091.webp` | （尚未生成） |
+| 91 | 情人節巧克力娘 | 節慶風 | 小轉圈・裙襬晃動 | 遊戲畫面 | `assets/static/outfit-091.webp` | `assets/animations/outfit-091.mp4` |
 | 92 | 生日蛋糕娘 | 節慶風 | 比愛心・眨眼 | 自然紀錄片 | `assets/static/outfit-092.webp` | （尚未生成） |
-| 93 | 雨天透明雨衣風 | 夏日風 | 吹飛吻・眨眼 | 料理節目 | `assets/static/outfit-093.webp` | （尚未生成） |
+| 93 | 雨天透明雨衣風 | 夏日風 | 吹飛吻・眨眼 | 料理節目 | `assets/static/outfit-093.webp` | `assets/animations/outfit-093.mp4` |
 | 94 | 雪地毛絨外套 | 冬日風 | 摀嘴打哈欠・眨眼 | 運動比賽 | `assets/static/outfit-094.webp` | （尚未生成） |
 | 95 | 瑜珈運動裝 | 運動風 | 伸懶腰・頭髮晃動 | 電影感場景 | `assets/static/outfit-095.webp` | （尚未生成） |
 | 96 | 池畔度假裝 | 夏日風 | 頭髮飄動・回眸微笑 | 天氣資訊畫面 | `assets/static/outfit-096.webp` | （尚未生成） |
