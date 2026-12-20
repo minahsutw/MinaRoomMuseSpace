@@ -9,7 +9,7 @@ Mina 住在自己的房間裡，有 100 套穿搭，每次進來換一套，還�
 ## 資源
 
 - 靜態圖：100 套
-- 微動畫：71 套
+- 微動畫：77 套
 
 ## 安裝
 
@@ -19,7 +19,7 @@ Mina 住在自己的房間裡，有 100 套穿搭，每次進來換一套，還�
 請幫我安裝「Mina 的房間」Space，資源在這個 GitHub repo：
 https://github.com/minahsutw/MinaRoomMuseSpace
 
-請使用 repo 內的程式碼與資源安裝，確認 100 套靜態圖與 71 套微動畫都正確載入，完成後告訴我。
+請使用 repo 內的程式碼與資源安裝，確認 100 套靜態圖與 77 套微動畫都正確載入，完成後告訴我。
 Original concept by Donma Hsu
 ```
 
