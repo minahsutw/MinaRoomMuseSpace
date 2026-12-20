@@ -61,9 +61,9 @@
 | 55 | 霓虹反骨娘 | 模型娘風 | 歪頭・微笑眨眼 | 電影感場景 | `assets/static/outfit-055.webp` | `assets/animations/outfit-055.mp4` |
 | 56 | 翡翠工程娘 | 模型娘風 | 伸懶腰・頭髮晃動 | 天氣資訊畫面 | `assets/static/outfit-056.webp` | `assets/animations/outfit-056.mp4` |
 | 57 | 藍白開源娘 | 模型娘風 | 點頭・眨眼 | 泛用動畫場景 | `assets/static/outfit-057.webp` | `assets/animations/outfit-057.mp4` |
-| 58 | 冰藍邏輯娘 | 模型娘風 | 比愛心・眨眼 | 音樂表演 | `assets/static/outfit-058.webp` | （尚未生成） |
-| 59 | 深海解題娘 | 模型娘風 | 撥頭髮・微笑 | 遊戲畫面 | `assets/static/outfit-059.webp` | （尚未生成） |
-| 60 | 粉紅娛樂娘 | 模型娘風 | 吹飛吻・眨眼 | 自然紀錄片 | `assets/static/outfit-060.webp` | （尚未生成） |
+| 58 | 冰藍邏輯娘 | 模型娘風 | 比愛心・眨眼 | 音樂表演 | `assets/static/outfit-058.webp` | `assets/animations/outfit-058.mp4` |
+| 59 | 深海解題娘 | 模型娘風 | 撥頭髮・微笑 | 遊戲畫面 | `assets/static/outfit-059.webp` | `assets/animations/outfit-059.mp4` |
+| 60 | 粉紅娛樂娘 | 模型娘風 | 吹飛吻・眨眼 | 自然紀錄片 | `assets/static/outfit-060.webp` | `assets/animations/outfit-060.mp4` |
 | 61 | 月白長文娘 | 模型娘風 | 摀嘴打哈欠・眨眼 | 料理節目 | `assets/static/outfit-061.webp` | `assets/animations/outfit-061.mp4` |
 | 62 | 法式浪漫娘 | 模型娘風 | 撥頭髮・微笑 | 運動比賽 | `assets/static/outfit-062.webp` | `assets/animations/outfit-062.mp4` |
 | 63 | 星雲雙子娘 | 模型娘風 | 比愛心・眨眼 | 電影感場景 | `assets/static/outfit-063.webp` | `assets/animations/outfit-063.mp4` |
@@ -73,8 +73,8 @@
 | 67 | 糖果短影音娘 | 模型娘風 | 托腮・歪頭微笑 | 遊戲畫面 | `assets/static/outfit-067.webp` | `assets/animations/outfit-067.mp4` |
 | 68 | 彩虹繪圖娘 | 模型娘風 | 擺手・歪頭 | 自然紀錄片 | `assets/static/outfit-068.webp` | `assets/animations/outfit-068.mp4` |
 | 69 | 紅金影格娘 | 模型娘風 | 歪頭・微笑眨眼 | 料理節目 | `assets/static/outfit-069.webp` | `assets/animations/outfit-069.mp4` |
-| 70 | 螢光綠算力娘 | 模型娘風 | 撥頭髮・微笑 | 運動比賽 | `assets/static/outfit-070.webp` | （尚未生成） |
-| 71 | 橘黑裝置娘 | 模型娘風 | 點頭・眨眼 | 電影感場景 | `assets/static/outfit-071.webp` | （尚未生成） |
+| 70 | 螢光綠算力娘 | 模型娘風 | 撥頭髮・微笑 | 運動比賽 | `assets/static/outfit-070.webp` | `assets/animations/outfit-070.mp4` |
+| 71 | 橘黑裝置娘 | 模型娘風 | 點頭・眨眼 | 電影感場景 | `assets/static/outfit-071.webp` | `assets/animations/outfit-071.mp4` |
 | 72 | 四色方塊娘 | 模型娘風 | 比愛心・眨眼 | 天氣資訊畫面 | `assets/static/outfit-072.webp` | （尚未生成） |
 | 73 | 紅色緞面晚裝 | 晚宴風 | 頭髮飄動・回眸微笑 | 泛用動畫場景 | `assets/static/outfit-073.webp` | （尚未生成） |
 | 74 | 透膚袖黑洋裝 | 晚宴風 | 撥頭髮・微笑 | 音樂表演 | `assets/static/outfit-074.webp` | （尚未生成） |
