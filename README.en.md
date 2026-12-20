@@ -25,4 +25,8 @@ When translating automatically, do not modify code identifiers, the database sch
 Original concept by Donma Hsu
 ```
 
+## License
+
+Licensed under the [MinaRoom Personal Use License 1.0](LICENSE). Free for personal and non-commercial use. Commercial use and redistribution require prior written permission.
+
 Original concept by Donma Hsu

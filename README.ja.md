@@ -25,4 +25,8 @@ Space を作る際は、部屋内のすべてのテキスト（UI、会話、ボ
 Original concept by Donma Hsu
 ```
 
+## ライセンス
+
+本プロジェクトは [MinaRoom Personal Use License 1.0](LICENSE) のもとで提供されます。個人利用および非商用利用は無料です。商用利用と再配布には、事前の書面による許可が必要です。
+
 Original concept by Donma Hsu

@@ -25,4 +25,8 @@ https://github.com/minahsutw/MinaRoomMuseSpace
 Original concept by Donma Hsu
 ```
 
+## 授權
+
+本專案採用 [MinaRoom Personal Use License 1.0](LICENSE)。免費供個人與非商業用途使用；商業使用與再散布須事先取得書面許可。
+
 Original concept by Donma Hsu
