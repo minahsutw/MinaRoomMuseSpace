@@ -2872,7 +2872,12 @@
         "origin": "blobs key outfit-87",
         "sha256": "5e06f58e24a9f970560e71863201825990314f7e90dbf563637712ef35d4c8ff"
       },
-      "animation": null
+      "animation": {
+        "file": "assets/animations/outfit-087.mp4",
+        "bytes": 9235651,
+        "origin": "blobs key outfit-anim-87.mp4",
+        "sha256": "03d11ec118c48b59f60d15d4b83b03733b53582c979e8e130526b0f8ab57d305"
+      }
     },
     {
       "id": 88,
@@ -2900,7 +2905,12 @@
         "origin": "blobs key outfit-88",
         "sha256": "8388f1dbb3e727e1c7572539ee2c9402d1b45e9fbf3b41529a2d60015eb824d8"
       },
-      "animation": null
+      "animation": {
+        "file": "assets/animations/outfit-088.mp4",
+        "bytes": 8030329,
+        "origin": "blobs key outfit-anim-88.mp4",
+        "sha256": "7463e4be6c0de7ea71dfa1c57c1d69c55ba8b8a7b13ac057a886754190805054"
+      }
     },
     {
       "id": 89,
