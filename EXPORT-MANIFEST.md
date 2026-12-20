@@ -71,3 +71,7 @@ repo 總量約 328 MiB，一般 git push 可行（不需要 Git LFS，但之後�
 新 Space 安裝時：程式碼放 Space 根目錄；`assets/static/` 100 張與 `assets/animations/` 82 支 MP4
 需寫入該 Space 的 blobs 並在 DB 建對應列（outfit_images：key `outfit-<id>`，bundled 1/2/3/30/50 除外；
 outfit_animations：key `outfit-anim-<id>.mp4`、status=ready），或由安裝 agent 依 catalog/outfits.json 對應表處理。
+
+## 待辦
+
+- 完成 100 支微動畫後，建立正式的 v1.0.0 Release（2026-12-20 指示；目前 82/100）。

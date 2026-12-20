@@ -21,6 +21,7 @@ https://github.com/minahsutw/MinaRoomMuseSpace
 
 Please install it using the code and resources in the repo, verify that all 100 static images and 82 micro-animations load correctly, and let me know when it is ready.
 When building the Space, please translate all text in the room (UI, dialogue, buttons, etc.) into my own language so I can use it in my language; do not keep the original language.
+When translating automatically, do not modify code identifiers, the database schema, or API contracts.
 Original concept by Donma Hsu
 ```
 
