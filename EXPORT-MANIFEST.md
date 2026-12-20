@@ -9,10 +9,10 @@
 - 靜態圖：**100 套齊全**，`assets/static/outfit-001.webp` … `outfit-100.webp`（原始 WebP 格式）。
   - 其中 1、2、3、30、50 為 bundled 資產（同時保留在 `client/src/assets/` 供程式直接 import）；
     其餘 95 套由 blobs 以 key `outfit-<id>` 匯出。每一套的來源、大小、SHA-256 記在 `catalog/outfits.json`。
-- 微動 MP4：**65 套**，`assets/animations/outfit-NNN.mp4`，編號：
-  1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 55, 56, 57, 61, 62, 63, 64, 65, 66, 67, 68, 69
+- 微動 MP4：**66 套**，`assets/animations/outfit-NNN.mp4`，編號：
+  1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 61, 62, 63, 64, 65, 66, 67, 68, 69
   （即 1–53、55、56、57、61–69；由 `outfit_animations` status=ready 且 blobs 檔案實際存在、容器 ftyp 驗證通過者匯出。）
-- 缺號：1–69 範圍內缺 **54、58、59、60**（尚未完成）；**70–100** 尚未生成微動（靜態圖已有）。
+- 缺號：1–69 範圍內缺 **58、59、60**（尚未完成）；**70–100** 尚未生成微動（靜態圖已有）。
   缺微動的套裝在房間內顯示靜態圖＋「微動待生成」，不影響使用。
 - 目錄/提示詞：`catalog/outfits.json`（100 套：名稱、風格、look、pose、台詞、小動作 label+action、
   電視節目 label+screen、靜態圖 prompt、柔化版 prompt、微動影片 prompt、檔案對應與 SHA-256）、
@@ -27,7 +27,7 @@
 | drizzle/ | 0.0 MiB (4,993 bytes) |
 | catalog/ | 0.8 MiB (840,267 bytes) |
 | assets/static/（100 張） | 57.3 MiB (60,111,680 bytes) |
-| assets/animations/（65 支 MP4） | 237.7 MiB (249,291,328 bytes) |
+| assets/animations/（66 支 MP4） | 239.4 MiB (251,006,800 bytes) |
 | **總計** | **299.3 MiB (313,890,487 bytes)** |
 
 最大單檔：`assets/animations/outfit-049.mp4`（8.3 MiB (8,702,316 bytes)），遠低於 GitHub 單檔 100 MB 上限；
@@ -68,6 +68,6 @@ repo 總量約 299 MiB，一般 git push 可行（不需要 Git LFS，但之後�
 
 ## 安裝提示（給 README 引用）
 
-新 Space 安裝時：程式碼放 Space 根目錄；`assets/static/` 100 張與 `assets/animations/` 65 支 MP4
+新 Space 安裝時：程式碼放 Space 根目錄；`assets/static/` 100 張與 `assets/animations/` 66 支 MP4
 需寫入該 Space 的 blobs 並在 DB 建對應列（outfit_images：key `outfit-<id>`，bundled 1/2/3/30/50 除外；
 outfit_animations：key `outfit-anim-<id>.mp4`、status=ready），或由安裝 agent 依 catalog/outfits.json 對應表處理。

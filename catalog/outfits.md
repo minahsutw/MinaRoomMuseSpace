@@ -57,7 +57,7 @@
 | 51 | 青綠智慧娘 | 模型娘風 | 擺手・歪頭 | 遊戲畫面 | `assets/static/outfit-051.webp` | `assets/animations/outfit-051.mp4` |
 | 52 | 橘金推理娘 | 模型娘風 | 歪頭・微笑眨眼 | 自然紀錄片 | `assets/static/outfit-052.webp` | `assets/animations/outfit-052.mp4` |
 | 53 | 奶茶創作娘 | 模型娘風 | 托腮・歪頭微笑 | 料理節目 | `assets/static/outfit-053.webp` | `assets/animations/outfit-053.mp4` |
-| 54 | 童話故事娘 | 模型娘風 | 擺手・歪頭 | 運動比賽 | `assets/static/outfit-054.webp` | （尚未生成） |
+| 54 | 童話故事娘 | 模型娘風 | 擺手・歪頭 | 運動比賽 | `assets/static/outfit-054.webp` | `assets/animations/outfit-054.mp4` |
 | 55 | 霓虹反骨娘 | 模型娘風 | 歪頭・微笑眨眼 | 電影感場景 | `assets/static/outfit-055.webp` | `assets/animations/outfit-055.mp4` |
 | 56 | 翡翠工程娘 | 模型娘風 | 伸懶腰・頭髮晃動 | 天氣資訊畫面 | `assets/static/outfit-056.webp` | `assets/animations/outfit-056.mp4` |
 | 57 | 藍白開源娘 | 模型娘風 | 點頭・眨眼 | 泛用動畫場景 | `assets/static/outfit-057.webp` | `assets/animations/outfit-057.mp4` |
