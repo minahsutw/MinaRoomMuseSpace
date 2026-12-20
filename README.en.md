@@ -9,7 +9,7 @@ Mina lives in her own room with 100 outfits. Each visit she changes outfit once,
 ## Resources
 
 - Static images: 100 outfits
-- Micro-animations: 77 outfits
+- Micro-animations: 78 outfits
 
 ## Install
 
@@ -19,7 +19,7 @@ Paste this to your Muse:
 Please install a "Mina's Room" Space for me. The resources are in this GitHub repo:
 https://github.com/minahsutw/MinaRoomMuseSpace
 
-Please install it using the code and resources in the repo, verify that all 100 static images and 77 micro-animations load correctly, and let me know when it is ready.
+Please install it using the code and resources in the repo, verify that all 100 static images and 78 micro-animations load correctly, and let me know when it is ready.
 Original concept by Donma Hsu
 ```
 

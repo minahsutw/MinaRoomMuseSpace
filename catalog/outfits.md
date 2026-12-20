@@ -77,7 +77,7 @@
 | 71 | 橘黑裝置娘 | 模型娘風 | 點頭・眨眼 | 電影感場景 | `assets/static/outfit-071.webp` | `assets/animations/outfit-071.mp4` |
 | 72 | 四色方塊娘 | 模型娘風 | 比愛心・眨眼 | 天氣資訊畫面 | `assets/static/outfit-072.webp` | `assets/animations/outfit-072.mp4` |
 | 73 | 紅色緞面晚裝 | 晚宴風 | 頭髮飄動・回眸微笑 | 泛用動畫場景 | `assets/static/outfit-073.webp` | `assets/animations/outfit-073.mp4` |
-| 74 | 透膚袖黑洋裝 | 晚宴風 | 撥頭髮・微笑 | 音樂表演 | `assets/static/outfit-074.webp` | （尚未生成） |
+| 74 | 透膚袖黑洋裝 | 晚宴風 | 撥頭髮・微笑 | 音樂表演 | `assets/static/outfit-074.webp` | `assets/animations/outfit-074.mp4` |
 | 75 | 白色蕾絲短洋裝 | 甜美風 | 歪頭・微笑眨眼 | 遊戲畫面 | `assets/static/outfit-075.webp` | （尚未生成） |
 | 76 | 牛仔吊帶短褲 | 夏日風 | 伸懶腰・頭髮晃動 | 自然紀錄片 | `assets/static/outfit-076.webp` | （尚未生成） |
 | 77 | 水手風短裙 | 學院風 | 敬禮・眨眼 | 料理節目 | `assets/static/outfit-077.webp` | `assets/animations/outfit-077.mp4` |
