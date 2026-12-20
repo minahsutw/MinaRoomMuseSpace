@@ -2504,7 +2504,12 @@
         "origin": "blobs key outfit-76",
         "sha256": "87919ee9951a0af2a3b2d2ac926ceb35a88bd7b12afa7c631bcc94af9ca7cae1"
       },
-      "animation": null
+      "animation": {
+        "file": "assets/animations/outfit-076.mp4",
+        "bytes": 7350791,
+        "origin": "blobs key outfit-anim-76.mp4",
+        "sha256": "4621027c542082e8db09df9d90c4591c1db7bdba99619061452d3071418c4087"
+      }
     },
     {
       "id": 77,
